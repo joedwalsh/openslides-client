@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="digivotaClientFaviconTitle">
+  <title id="digivotaClientFaviconTitle">DIGIVOTA</title>
+  <rect width="64" height="64" rx="16" fill="#1c3d5a"/>
+  <path d="M18 20h19l6 6v13l-6 6H18z" fill="#f7f1e8"/>
+  <path d="M43 20h3c7 0 12 5 12 12v1c0 6-5 11-12 11h-3z" fill="#d97346"/>
+  <path d="M26 35l6 6 12-14" fill="none" stroke="#d97346" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</svg>

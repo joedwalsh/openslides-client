@@ -1,12 +1,12 @@
 <main>
     @if (!supported) {
         <h1 class="center spacer-top-20">
-            {{ 'Your browser is not supported by OpenSlides!' | translate }}
+            {{ 'Your browser is not supported by this portal!' | translate }}
         </h1>
     }
     @if (supported) {
         <h1 class="center spacer-top-20">
-            {{ 'Congratuations! Your browser is supported by OpenSlides.' | translate }}
+            {{ 'Your browser is supported by this portal.' | translate }}
         </h1>
     }
 
@@ -31,7 +31,7 @@
 
             <div class="spacer-top-20">
                 <p>
-                    {{ 'OpenSlides recommends' | translate }}
+                    {{ 'DIGIVOTA recommends' | translate }}
                     @for (browser of recommendedBrowsers; track browser; let isLast = $last) {
                         <span>
                             <a [href]="browser.url">{{ browser.name }}</a>

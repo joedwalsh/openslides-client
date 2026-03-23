@@ -81,9 +81,9 @@ export class ParticipantPdfService {
      * @returns pdfMake definitions
      */
     private createUserAccessContent(user: ViewUser): Column[] {
-        const columnOpenSlides: Column[] = [
+        const columnPortal: Column[] = [
             {
-                text: this.translate.instant(`OpenSlides access data`),
+                text: this.translate.instant(`Portal access data`),
                 style: `userDataHeading`
             },
             {
@@ -117,7 +117,7 @@ export class ParticipantPdfService {
         ];
         // url qr code
         if (this.orgaSettingsService.instant(`url`)) {
-            columnOpenSlides.push(
+            columnPortal.push(
                 {
                     qr: this.orgaSettingsService.instant(`url`),
                     fit: 120,
@@ -129,7 +129,7 @@ export class ParticipantPdfService {
                 }
             );
         }
-        return columnOpenSlides;
+        return columnPortal;
     }
 
     /**

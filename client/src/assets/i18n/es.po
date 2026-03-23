@@ -806,7 +806,13 @@ msgid "Back"
 msgstr "Atrás"
 
 msgid "Back to OpenSlides"
-msgstr "Volver a OpenSlides"
+msgstr "Volver al portal"
+
+msgid "Back to portal"
+msgstr "Volver al portal"
+
+msgid "DIGIVOTA recommends"
+msgstr "DIGIVOTA recomienda"
 
 msgid "Back to login"
 msgstr "Volver al inicio"
@@ -3855,13 +3861,22 @@ msgid "Open projection dialog"
 msgstr "Abrir el diálogo de proyección"
 
 msgid "OpenSlides URL"
-msgstr "OpenSlides URL"
+msgstr "URL del portal"
 
 msgid "OpenSlides access data"
-msgstr "Datos de accesso de OpenSlides"
+msgstr "Datos de acceso al portal"
+
+msgid "Portal access data"
+msgstr "Datos de acceso al portal"
+
+msgid "Portal URL"
+msgstr "URL del portal"
+
+msgid "Review local release notes with your administrator."
+msgstr "Revise las notas de la version local con la administracion."
 
 msgid "OpenSlides help (FAQ)"
-msgstr "Ayuda de OpenSlides (PREGUNTAS MÁS FRECUENTES)"
+msgstr "Ayuda del portal"
 
 msgid ""
 "OpenSlides offers various speaking list customizations for use in "
@@ -5842,7 +5857,28 @@ msgid "Web interface header logo"
 msgstr "Logo de la cabecera de la interfaz web"
 
 msgid "Welcome to OpenSlides"
-msgstr "Bienvenido a OpenSlides"
+msgstr "Portal de la Comunidad"
+
+msgid "Portal de la Comunidad"
+msgstr "Portal de la Comunidad"
+
+msgid "Consulte a la administracion para recibir ayuda local y credenciales de acceso."
+msgstr "Consulte a la administracion para recibir ayuda local y credenciales de acceso."
+
+msgid "Use JSON key:value structure (key = portal attribute name, value = IdP attribute name)."
+msgstr "Utiliza la estructura JSON clave:valor (clave = nombre del atributo del portal, valor = nombre del atributo IdP)."
+
+msgid "Using this portal over HTTP 1.1 or lower is not supported. Make sure you can use HTTP 2 to continue."
+msgstr "No se admite el uso de este portal con HTTP 1.1 o versiones anteriores. Asegurese de poder usar HTTP 2 para continuar."
+
+msgid "Using this portal over HTTP is not supported. Enable HTTPS to continue."
+msgstr "El uso de este portal a traves de HTTP no es compatible. Habilite HTTPS para continuar."
+
+msgid "Your browser is not supported by this portal!"
+msgstr "Su navegador no es compatible con este portal."
+
+msgid "Your browser is supported by this portal."
+msgstr "Su navegador es compatible con este portal."
 
 msgid "What is new?"
 msgstr "¿Qué hay de nuevo?"

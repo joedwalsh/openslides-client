@@ -2,16 +2,21 @@
     <div class="content-wrapper">
         <mat-toolbar class="login-logo-bar" color="primary">
             <a routerLink="/login" [queryParams]="{ checkBrowser: false }">
-                <img alt="OpenSlides-logo" src="assets/img/openslides-logo-dark.svg" />
+                <img alt="DIGIVOTA" src="assets/img/digivota-logo-dark.svg" />
             </a>
         </mat-toolbar>
+
+        <div class="branding-copy">
+            <span class="eyebrow">DIGIVOTA</span>
+            <p>Portal de la Comunidad para juntas locales y votacion conforme a la LPH.</p>
+        </div>
 
         <div class="main-router">
             <router-outlet></router-outlet>
         </div>
 
         <div class="footer">
-            <a href="https://openslides.com" target="_bank">© Copyright by OpenSlides</a>
+            <span class="brand-label">Portal de la Comunidad</span>
             &middot;
             <a routerLink="legalnotice">
                 {{ 'Legal notice' | translate }}

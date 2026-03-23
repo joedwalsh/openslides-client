@@ -95,7 +95,7 @@
                     <!-- System url -->
                     <section>
                         <mat-form-field subscriptSizing="dynamic">
-                            <mat-label>{{ 'OpenSlides URL' | translate }}</mat-label>
+                            <mat-label>{{ 'Portal URL' | translate }}</mat-label>
                             <input formControlName="url" matInput />
                             <mat-hint>
                                 {{ 'Used for invitation emails and QRCode in PDF of access data.' | translate }}
@@ -182,7 +182,7 @@
                             <textarea formControlName="saml_attr_mapping" matInput [rows]="ssoConfigRows"></textarea>
                             <mat-hint>
                                 {{
-                                    'Use JSON key:value structure (key = OpenSlides attribute name, value = IdP attribute name).'
+                                    'Use JSON key:value structure (key = portal attribute name, value = IdP attribute name).'
                                         | translate
                                 }}
                             </mat-hint>

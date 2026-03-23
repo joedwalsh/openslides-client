@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-labelledby="digivotaClientLogoTitle">
+  <title id="digivotaClientLogoTitle">DIGIVOTA</title>
+  <rect x="8" y="12" width="72" height="72" rx="18" fill="#1c3d5a"/>
+  <path d="M24 35h26l8 8v18l-8 8H24z" fill="#f7f1e8"/>
+  <path d="M58 35h8c9 0 16 7 16 17v4c0 9-7 16-16 16h-8z" fill="#d97346"/>
+  <path d="M36 54l8 8 17-18" fill="none" stroke="#d97346" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <text x="100" y="44" fill="#1c3d5a" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="2">DIGIVOTA</text>
+  <text x="100" y="70" fill="#5b6773" font-family="'Segoe UI', Arial, sans-serif" font-size="15">Portal de la Comunidad</text>
+</svg>

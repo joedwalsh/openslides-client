@@ -3,7 +3,7 @@
 import { _ } from '@ngx-translate/core';
 
 export const meetingSettingsDefaults: Record<string, any> = {
-    name: `Meeting title`,
+    name: `Portal de la Comunidad`,
     enable_anonymous: false,
     export_csv_separator: `;`,
     export_csv_encoding: `utf-8`,
@@ -83,13 +83,13 @@ export const meetingSettingsDefaults: Record<string, any> = {
     users_allow_self_set_present: true,
     users_enable_vote_weight: false,
     users_enable_vote_delegations: false,
-    users_pdf_welcometitle: _(`Welcome to OpenSlides`),
-    users_pdf_welcometext: _(`[Place for your welcome and help text.]`),
+    users_pdf_welcometitle: _(`Portal de la Comunidad`),
+    users_pdf_welcometext: _(`Consulte a la administracion para recibir ayuda local y credenciales de acceso.`),
     users_pdf_wlan_encryption: `WPA`,
     users_pdf_url: `https://example.com`,
-    users_email_sender: `OpenSlides`,
-    users_email_subject: _(`OpenSlides access data`),
-    users_email_body: `Dear {name},\n\nthis is your personal OpenSlides login:\n\n{url}\nUsername: {username}\nPassword: {password}\n\n\nThis email was generated automatically.`,
+    users_email_sender: `DIGIVOTA`,
+    users_email_subject: _(`Portal access data`),
+    users_email_body: `Hola {name},\n\nestos son sus datos de acceso al portal local:\n\n{url}\nUsuario: {username}\nContrasena: {password}\n\n\nEste mensaje se ha generado automaticamente.`,
     conference_show: false,
     conference_los_restriction: true,
     conference_auto_connect: false,

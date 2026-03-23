@@ -20,9 +20,9 @@ import { ParentErrorStateMatcher } from 'src/app/ui/modules/search-selector/vali
 
 import { BrowserSupportService } from '../../../../services/browser-support.service';
 
-const HTTP_WARNING = _(`Using OpenSlides over HTTP is not supported. Enable HTTPS to continue.`);
+const HTTP_WARNING = _(`Using this portal over HTTP is not supported. Enable HTTPS to continue.`);
 const HTTP_H1_WARNING = _(
-    `Using OpenSlides over HTTP 1.1 or lower is not supported. Make sure you can use HTTP 2 to continue.`
+    `Using this portal over HTTP 1.1 or lower is not supported. Make sure you can use HTTP 2 to continue.`
 );
 
 interface LoginValues {

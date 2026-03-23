@@ -1,8 +1,8 @@
 {
-    "name": "OpenSlides",
-    "short_name": "OpenSlides",
-    "theme_color": "#000000",
-    "background_color": "#ffffff",
+    "name": "DIGIVOTA Portal de la Comunidad",
+    "short_name": "DIGIVOTA",
+    "theme_color": "#d97346",
+    "background_color": "#f7f1e8",
     "display": "standalone",
     "scope": "./",
     "start_url": "./",

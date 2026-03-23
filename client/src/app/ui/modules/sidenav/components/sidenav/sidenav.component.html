@@ -60,20 +60,14 @@
             <os-logo [footer]="true"></os-logo>
         </div>
         <div class="copyright-sign-container padding-bottom-20">
-            <a
-                class="copyright-link"
-                href="https://openslides.com"
-                mat-menu-item
-                target="_blank"
-                (click)="mobileAutoCloseNav()"
-            >
+            <div class="copyright-link" (click)="mobileAutoCloseNav()">
                 <span>
                     <small>
                         <os-copyright-sign></os-copyright-sign>
-                        &nbsp;Copyright by OpenSlides
+                        &nbsp;Portal de la Comunidad
                     </small>
                 </span>
-            </a>
+            </div>
         </div>
         @if (isOpen) {
             <ng-container [ngTemplateOutlet]="sideNavToggleButton"></ng-container>
